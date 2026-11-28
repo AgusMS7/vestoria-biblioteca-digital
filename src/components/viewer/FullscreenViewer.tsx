@@ -267,6 +267,7 @@ export function FullscreenViewer({
           className="absolute inset-0 flex items-center justify-center overflow-hidden"
         >
           {currentMedia.type === 'image' ? (
+            // eslint-disable-next-line @next/next/no-img-element -- imágenes remotas de Drive; next/image no aplica
             <img
               src={currentMedia.mediaUrl}
               alt={currentMedia.title || ''}
