@@ -104,6 +104,7 @@ export function AlbumCard({ album, index }: AlbumCardProps) {
           
           <div className="absolute inset-0 left-7 flex flex-col">
             <div className="relative flex-1 overflow-hidden m-2 mb-0 rounded-t-sm">
+              {/* eslint-disable-next-line @next/next/no-img-element -- imágenes remotas de Drive; next/image no aplica */}
               <img
                 src={album.coverImage}
                 alt={album.title}

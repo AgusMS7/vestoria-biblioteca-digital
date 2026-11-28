@@ -40,6 +40,7 @@ export function Header({
         <div className="max-w-6xl mx-auto relative z-10">
           <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex items-center justify-center lg:justify-start gap-3 transition-transform duration-300 hover:scale-[1.01]">
+              {/* eslint-disable-next-line @next/next/no-img-element -- imágenes remotas de Drive; next/image no aplica */}
               <img
                 src="/book-gift-present-svgrepo-com.svg"
                 alt={siteName}

@@ -169,6 +169,7 @@ function PolaroidPhoto({
         <div className="relative aspect-square overflow-hidden bg-gradient-to-br from-gray-200 to-gray-300">
           {isVisible ? (
             <>
+              {/* eslint-disable-next-line @next/next/no-img-element -- imágenes remotas de Drive; next/image no aplica */}
               <img
                 src={item.thumbnailUrl}
                 alt={item.fileName}
